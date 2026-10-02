@@ -18,4 +18,6 @@ On your phone: open TikTok → your profile → the reposts tab (⇄ icon), and 
 python tiktok_repost_remover.py              # removes all reposts
 python tiktok_repost_remover.py --max 5      # limits the number of removals to 5
 python tiktok_repost_remover.py --dry-run    # simulates the process without interacting with the phone
+
+python tiktok_repost_remover.py --fast --max 5
 ```
